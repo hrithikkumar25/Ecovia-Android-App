@@ -1,7 +1,6 @@
-# GreenGauge (Ecovia) — Android Sustainability & Carbon Tracker
+ # Ecovia – Eco-Friendly Living Guide (Android App) & Carbon Tracker
 
-GreenGauge is a native Android application built with Kotlin, XML + Material Design, Firebase Authentication, and Cloud Firestore that helps users track their daily carbon footprint, discover eco-friendly products, adopt sustainability tips, and achieve personal green goals.
-
+Ecovia is a native Android application built with Kotlin, XML + Material Design, Firebase Authentication, and Cloud Firestore that helps users track their daily carbon footprint, discover eco-friendly products, adopt sustainability tips, and achieve personal green goals.
 ## Problem Statement
 
 Individuals often want to lower their environmental impact but lack a unified mobile tool to quantify everyday emissions (transportation, energy, diet, waste, water, shopping), discover verified sustainable alternatives, and stay motivated through measurable goals and challenges.
