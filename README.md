@@ -14,7 +14,9 @@ Ecovia solves this by providing an evidence-based personal carbon accounting pla
 
 ## Features
 
-- **Modern Green & White UI/UX Redesign**: Designed with clean white backgrounds (`#F7FAF7`), primary forest green (`#1B5E20`), light green accents (`#E8F5E9`), rounded cards, crisp typography (`#1B2E1B`), and Material Design 3 guidelines.
+- **Nature + Modern Fintech UI/UX Redesign**: Built with Forest Green (`#123D32`), Primary Emerald (`#238B68`), Secondary Green (`#55A77A`), Mint Background (`#E5F3E9`), Warm Cream (`#F6F4E9`), White Cards (`#FFFFFF`), Forest Charcoal Text (`#19372B`), Lime Accent (`#C4E86B`), and Coral Accent (`#F28C70`).
+- **Interactive Animations**: Smooth cubic bezier chart entry animation (`MPAndroidChart`), animated circular carbon progress indicator, scale/fade splash transitions, and tactile button feedback.
+- **Fixed System Inset & Status Bar Layout**: Native `fitsSystemWindows` and edge-to-edge layout handling ensuring the toolbar and dashboard title never overlap the notch, clock, or status bar icons.
 - **Firebase Authentication**: Email/password registration and login, password reset, Google Sign-In support, persistent session routing, and clean sign-out.
 - **Dashboard**: Real-time summary of total/weekly/monthly CO₂ emissions, sustainability score, level, streak days, category breakdown, 7-day trend chart (`MPAndroidChart`), daily eco tip, recent activities, and quick navigation.
 - **Carbon Tracking**: Log activities across 6 categories (`Transportation`, `Energy`, `Diet`, `Waste`, `Water`, `Shopping`) manually or with GPS distance capture, view category-filtered history, edit entries, delete entries with automatic daily footprint recalculation, and one-tap **CSV Data Export**.

@@ -104,17 +104,31 @@ class DashboardFragment : Fragment(), UniversalAdapterListener {
     private fun observeViewModel() {
         viewModel.currentUser.observe(viewLifecycleOwner) { user ->
             if (user != null) {
-                binding.tvWelcome.text = "Welcome back, ${user.name}!"
+                binding.tvWelcomeGreeting.text = "Hello, ${user.name.split(" ").firstOrNull() ?: "there"}"
+                binding.tvWelcome.text = user.name
                 binding.tvTotalPoints.text = user.totalPoints.formatInteger()
-                binding.tvLevel.text = "Level ${user.level}"
-                binding.tvStreakDays.text = "${user.streakDays} days"
+                binding.tvLevel.text = user.level.toString()
+                binding.tvStreakDays.text = "${user.streakDays}d"
+                if (ValidationUtils.isValidUrl(user.profileImageUrl)) {
+                    com.bumptech.glide.Glide.with(this)
+                        .load(user.profileImageUrl)
+                        .placeholder(R.drawable.ic_profile)
+                        .circleCrop()
+                        .into(binding.ivDashboardAvatar)
+                }
             } else {
-                binding.tvWelcome.text = "Welcome to GreenGauge"
+                binding.tvWelcomeGreeting.text = "Welcome to Ecovia"
+                binding.tvWelcome.text = "Eco Explorer"
             }
         }
 
         viewModel.totalEmissions.observe(viewLifecycleOwner) { total ->
             binding.tvCarbonFootprint.text = total.formatEmission()
+            // Animate circular indicator: score-based or emission target progress
+            val targetProgress = (100 - (total.coerceAtMost(50.0) * 2)).toInt().coerceIn(10, 100)
+            android.animation.ObjectAnimator.ofInt(binding.pbCarbonCircle, "progress", binding.pbCarbonCircle.progress, targetProgress)
+                .setDuration(700)
+                .start()
         }
 
         viewModel.weeklyEmissions.observe(viewLifecycleOwner) { weekly ->
@@ -219,20 +233,23 @@ class DashboardFragment : Fragment(), UniversalAdapterListener {
         }
 
         val dataSet = LineDataSet(entries, "Daily CO2 Emissions (kg)").apply {
-            color = Color.parseColor("#1B5E20")
-            setCircleColor(Color.parseColor("#2E7D32"))
-            valueTextColor = Color.parseColor("#1B2E1B")
-            lineWidth = 2.5f
-            circleRadius = 4f
+            color = Color.parseColor("#238B68")
+            setCircleColor(Color.parseColor("#123D32"))
+            circleHoleColor = Color.parseColor("#C4E86B")
+            valueTextColor = Color.parseColor("#19372B")
+            lineWidth = 2.8f
+            circleRadius = 4.5f
             valueTextSize = 10f
             setDrawFilled(true)
-            fillColor = Color.parseColor("#E8F5E9")
-            fillAlpha = 120
+            fillColor = Color.parseColor("#55A77A")
+            fillAlpha = 65
+            mode = LineDataSet.Mode.CUBIC_BEZIER
         }
 
         binding.chartProgress.xAxis.valueFormatter = IndexAxisValueFormatter(labels)
         binding.chartProgress.xAxis.granularity = 1f
         binding.chartProgress.data = LineData(dataSet)
+        binding.chartProgress.animateY(800)
         binding.chartProgress.invalidate()
     }
 

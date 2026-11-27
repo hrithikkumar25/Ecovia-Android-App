@@ -1,48 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <!-- Base App Theme - Premium Modern Green & White Theme -->
+    <!-- Base App Theme - Nature + Modern Fintech -->
     <style name="Theme.Ecovia" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">#1B5E20</item>
-        <item name="colorPrimaryVariant">#2E7D32</item>
-        <item name="colorSecondary">#2E7D32</item>
-        <item name="colorSecondaryVariant">#1B5E20</item>
-        <item name="colorSurface">#FFFFFF</item>
-        <item name="android:colorBackground">#F7FAF7</item>
+        <item name="colorPrimary">@color/forest_green</item>
+        <item name="colorPrimaryVariant">@color/primary_emerald</item>
+        <item name="colorSecondary">@color/secondary_green</item>
+        <item name="colorSecondaryVariant">@color/primary_emerald</item>
+        <item name="colorSurface">@color/white_cards</item>
+        <item name="android:colorBackground">@color/mint_background</item>
         <item name="colorOnPrimary">#FFFFFF</item>
         <item name="colorOnSecondary">#FFFFFF</item>
-        <item name="colorOnSurface">#1B2E1B</item>
-        <item name="colorOnBackground">#1B2E1B</item>
-        <item name="android:statusBarColor">#F7FAF7</item>
-        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="colorOnSurface">@color/primary_text</item>
+        <item name="colorOnBackground">@color/primary_text</item>
+        <item name="android:statusBarColor">@color/mint_background</item>
+        <item name="android:navigationBarColor">@color/white_cards</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:windowLightNavigationBar">true</item>
         <item name="android:forceDarkAllowed">false</item>
     </style>
 
     <style name="MyDatePickerSpinnerStyle" parent="android:Widget.Material.Light.DatePicker">
-        <item name="android:textColorPrimary">#1B2E1B</item>
-        <item name="android:textColorSecondary">#6B7C6B</item>
-        <item name="android:colorControlNormal">#1B5E20</item>
+        <item name="android:textColorPrimary">@color/primary_text</item>
+        <item name="android:textColorSecondary">@color/secondary_text</item>
+        <item name="android:colorControlNormal">@color/primary_emerald</item>
     </style>
 
     <style name="CustomSearchViewStyle" parent="Widget.AppCompat.SearchView">
-        <item name="android:textColor">#1B2E1B</item>
-        <item name="android:textColorHint">#6B7C6B</item>
+        <item name="android:textColor">@color/primary_text</item>
+        <item name="android:textColorHint">@color/secondary_text</item>
         <item name="queryBackground">@android:color/transparent</item>
         <item name="submitBackground">@android:color/transparent</item>
     </style>
 
     <!-- Splash Screen Theme -->
     <style name="Theme.Ecovia.Splash" parent="Theme.Ecovia">
-        <item name="android:windowBackground">#F7FAF7</item>
+        <item name="android:windowBackground">@color/forest_green</item>
         <item name="android:windowNoTitle">true</item>
         <item name="android:windowFullscreen">false</item>
+        <item name="android:statusBarColor">@color/forest_green</item>
+        <item name="android:windowLightStatusBar">false</item>
     </style>
 
     <!-- Authentication Theme -->
     <style name="Theme.Ecovia.Auth" parent="Theme.Ecovia">
-        <item name="android:windowBackground">#F7FAF7</item>
+        <item name="android:windowBackground">@color/mint_background</item>
     </style>
 
 </resources>

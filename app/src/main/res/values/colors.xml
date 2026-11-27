@@ -1,81 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- ECOVIA Brand Palette (Green & White Modern Sustainability Theme) -->
-    <color name="primary_green">#1B5E20</color>
-    <color name="primary_dark">#1B5E20</color>
-    <color name="primary_forest_green">#1B5E20</color>
-    <color name="secondary_green">#2E7D32</color>
-    <color name="light_green">#E8F5E9</color>
-    <color name="accent_green">#A5D6A7</color>
-    <color name="accent_green_light">#E8F5E9</color>
-    <color name="accent_green_dark">#1B5E20</color>
+    <!-- ECOVIA Brand Palette (Nature + Modern Fintech) -->
+    <!-- Primary Colors -->
+    <color name="forest_green">#123D32</color>
+    <color name="primary_emerald">#238B68</color>
+    <color name="secondary_green">#55A77A</color>
+    <color name="primary_green">#238B68</color>
+    <color name="primary_dark">#123D32</color>
+    <color name="primary_forest_green">#123D32</color>
 
-    <!-- Background and Surface Colors -->
-    <color name="background_light">#F7FAF7</color>
-    <color name="background_primary">#F7FAF7</color>
-    <color name="background_secondary">#FFFFFF</color>
-    <color name="background_tertiary">#E8F5E9</color>
+    <!-- Backgrounds & Surfaces -->
+    <color name="mint_background">#E5F3E9</color>
+    <color name="warm_cream">#F6F4E9</color>
+    <color name="white_cards">#FFFFFF</color>
+    <color name="background_light">#E5F3E9</color>
+    <color name="background_primary">#E5F3E9</color>
+    <color name="background_secondary">#F6F4E9</color>
+    <color name="background_tertiary">#E5F3E9</color>
     <color name="card_background">#FFFFFF</color>
     <color name="card_elevated">#FFFFFF</color>
     <color name="surface_light">#FFFFFF</color>
     <color name="surface_dark">#FFFFFF</color>
 
-    <!-- Typography Colors -->
-    <color name="text_primary">#1B2E1B</color>
-    <color name="text_secondary">#6B7C6B</color>
+    <!-- Accents -->
+    <color name="accent_lime">#C4E86B</color>
+    <color name="coral_accent">#F28C70</color>
+    <color name="accent_green">#C4E86B</color>
+    <color name="accent_green_light">#E5F3E9</color>
+    <color name="accent_green_dark">#123D32</color>
+    <color name="light_green">#E5F3E9</color>
+
+    <!-- Typography -->
+    <color name="primary_text">#19372B</color>
+    <color name="secondary_text">#718078</color>
+    <color name="text_primary">#19372B</color>
+    <color name="text_secondary">#718078</color>
     <color name="text_tertiary">#8D9B8D</color>
     <color name="text_hint">#9EA99E</color>
     <color name="text_disabled">#B0BEB0</color>
 
-    <!-- Status & Semantic Colors -->
-    <color name="success">#2E7D32</color>
+    <!-- Status & Semantic -->
+    <color name="success">#238B68</color>
     <color name="warning">#F57C00</color>
     <color name="error">#D32F2F</color>
     <color name="info">#1976D2</color>
 
     <!-- Dividers & Borders -->
-    <color name="divider">#E0E8E0</color>
+    <color name="divider">#D9E6DD</color>
     <color name="border">#D0DCD0</color>
-    <color name="border_focused">#1B5E20</color>
+    <color name="border_focused">#238B68</color>
 
-    <!-- Button Colors -->
-    <color name="button_primary">#1B5E20</color>
-    <color name="button_primary_pressed">#2E7D32</color>
-    <color name="button_secondary">#E8F5E9</color>
-    <color name="button_secondary_pressed">#C8E6C9</color>
+    <!-- Buttons -->
+    <color name="button_primary">#123D32</color>
+    <color name="button_primary_pressed">#238B68</color>
+    <color name="button_secondary">#E5F3E9</color>
+    <color name="button_secondary_pressed">#C4E86B</color>
     <color name="button_disabled">#C5D1C5</color>
 
-    <!-- Input Field Colors -->
+    <!-- Inputs -->
     <color name="input_background">#FFFFFF</color>
     <color name="input_border">#D0DCD0</color>
-    <color name="input_border_focused">#1B5E20</color>
-    <color name="input_text">#1B2E1B</color>
-    <color name="input_hint">#6B7C6B</color>
+    <color name="input_border_focused">#238B68</color>
+    <color name="input_text">#19372B</color>
+    <color name="input_hint">#718078</color>
 
     <!-- Progress & Indicators -->
-    <color name="progress_background">#E8F5E9</color>
-    <color name="progress_primary">#1B5E20</color>
-    <color name="progress_secondary">#2E7D32</color>
+    <color name="progress_background">#E5F3E9</color>
+    <color name="progress_primary">#238B68</color>
+    <color name="progress_secondary">#55A77A</color>
 
-    <!-- Navigation Colors -->
-    <color name="nav_background">#FFFFFF</color>
-    <color name="nav_selected">#1B5E20</color>
-    <color name="nav_unselected">#6B7C6B</color>
-
-    <!-- Chart Colors -->
-    <color name="chart_green">#1B5E20</color>
-    <color name="chart_light_green">#81C784</color>
-    <color name="chart_fill">#E8F5E9</color>
-
-    <!-- Sustainability Rating Colors -->
-    <color name="rating_excellent">#1B5E20</color>
-    <color name="rating_good">#2E7D32</color>
-    <color name="rating_average">#F57C00</color>
-    <color name="rating_poor">#D32F2F</color>
-
-    <!-- Gamification Colors -->
-    <color name="badge_gold">#F57F17</color>
-    <color name="badge_silver">#78909C</color>
-    <color name="badge_bronze">#8D6E63</color>
-    <color name="streak_fire">#E65100</color>
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_selected">#123D32</color>
+    <color name="bottom_nav_unselected">#718078</color>
 </resources>

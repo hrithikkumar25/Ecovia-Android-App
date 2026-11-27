@@ -2,18 +2,18 @@
 <resources>
 
     <style name="Theme.Ecovia" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">#1B5E20</item>
-        <item name="colorPrimaryVariant">#2E7D32</item>
-        <item name="colorSecondary">#2E7D32</item>
-        <item name="colorSecondaryVariant">#1B5E20</item>
-        <item name="colorSurface">#FFFFFF</item>
-        <item name="android:colorBackground">#F7FAF7</item>
+        <item name="colorPrimary">@color/forest_green</item>
+        <item name="colorPrimaryVariant">@color/primary_emerald</item>
+        <item name="colorSecondary">@color/secondary_green</item>
+        <item name="colorSecondaryVariant">@color/primary_emerald</item>
+        <item name="colorSurface">@color/white_cards</item>
+        <item name="android:colorBackground">@color/mint_background</item>
         <item name="colorOnPrimary">#FFFFFF</item>
         <item name="colorOnSecondary">#FFFFFF</item>
-        <item name="colorOnSurface">#1B2E1B</item>
-        <item name="colorOnBackground">#1B2E1B</item>
-        <item name="android:statusBarColor">#F7FAF7</item>
-        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="colorOnSurface">@color/primary_text</item>
+        <item name="colorOnBackground">@color/primary_text</item>
+        <item name="android:statusBarColor">@color/mint_background</item>
+        <item name="android:navigationBarColor">@color/white_cards</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:windowLightNavigationBar">true</item>
         <item name="android:forceDarkAllowed">false</item>
