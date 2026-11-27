@@ -3,5 +3,6 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:padding="16dp"
-    android:textColor="#FFFFFF"
-    android:background="#282828" />
+    android:textColor="#1B2E1B"
+    android:background="#FFFFFF"
+    android:textSize="14sp" />

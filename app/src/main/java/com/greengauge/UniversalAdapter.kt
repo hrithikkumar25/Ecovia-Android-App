@@ -238,14 +238,14 @@ class UniversalAdapter(
         }
 
         private fun resetViews() {
-            val white = ContextCompat.getColor(itemView.context, android.R.color.white)
-            val gray = ContextCompat.getColor(itemView.context, R.color.text_secondary)
-            tvItemTitle.setTextColor(white)
-            tvItemSubtitle.setTextColor(gray)
-            tvItemDescription.setTextColor(white)
-            tvPrimaryMetricValue.setTextColor(ContextCompat.getColor(itemView.context, R.color.accent_green_light))
-            tvSecondaryMetricValue.setTextColor(white)
-            tvTertiaryMetricValue.setTextColor(white)
+            val textPrimary = ContextCompat.getColor(itemView.context, R.color.text_primary)
+            val textSecondary = ContextCompat.getColor(itemView.context, R.color.text_secondary)
+            tvItemTitle.setTextColor(textPrimary)
+            tvItemSubtitle.setTextColor(textSecondary)
+            tvItemDescription.setTextColor(textPrimary)
+            tvPrimaryMetricValue.setTextColor(ContextCompat.getColor(itemView.context, R.color.primary_green))
+            tvSecondaryMetricValue.setTextColor(textPrimary)
+            tvTertiaryMetricValue.setTextColor(textPrimary)
 
             ivItemIcon.setImageResource(R.drawable.ic_eco_logo)
             ivBookmark.visibility = View.GONE

@@ -7,9 +7,11 @@ Individuals often want to lower their environmental impact but lack a unified mo
 
 ## Features
 
+- **Modern Green & White UI/UX Redesign**: Designed with clean white backgrounds (`#F7FAF7`), primary forest green (`#1B5E20`), light green accents (`#E8F5E9`), rounded cards, crisp typography (`#1B2E1B`), and Material Design 3 guidelines.
 - **Firebase Authentication**: Email/password registration and login, password reset, Google Sign-In support, persistent session routing, and clean sign-out.
 - **Dashboard**: Real-time summary of total/weekly/monthly CO₂ emissions, sustainability score, level, streak days, category breakdown, 7-day trend chart (`MPAndroidChart`), daily eco tip, recent activities, and quick navigation.
-- **Carbon Tracking**: Log activities across 6 categories (`Transportation`, `Energy`, `Diet`, `Waste`, `Water`, `Shopping`) manually or with GPS distance capture, view category-filtered history, edit entries, and delete entries with automatic daily footprint recalculation.
+- **Carbon Tracking**: Log activities across 6 categories (`Transportation`, `Energy`, `Diet`, `Waste`, `Water`, `Shopping`) manually or with GPS distance capture, view category-filtered history, edit entries, delete entries with automatic daily footprint recalculation, and one-tap **CSV Data Export**.
+- **Firebase Cloud Messaging (FCM)**: Custom `EcoviaFirebaseMessagingService` with notification channels, customizable push alerts, and deep links.
 - **Eco Products**: Browse seeded eco-friendly products from Firestore, search, filter by category or wishlist, sort by rating/price/reviews, compare two products side-by-side, scan barcodes (`ZXing`), and find nearby eco stores via Google Maps.
 - **Sustainability Tips**: Browse, search, and filter tips by category and difficulty; bookmark, like, share, create community tips, and mark tips implemented (with per-user state in `user_tip_states`).
 - **User Profile**: View and edit profile details, upload profile photos (`Firebase Storage` + Android Photo Picker), track achievements, create/update/delete goals, join/update challenges, view the real-user Firestore leaderboard, and persist notification preferences.

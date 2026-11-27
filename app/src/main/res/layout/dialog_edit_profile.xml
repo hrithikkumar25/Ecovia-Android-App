@@ -4,14 +4,14 @@
     android:layout_height="wrap_content"
     android:orientation="vertical"
     android:padding="24dp"
-    android:background="#2E2E2E">
+    android:background="#FFFFFF">
     <ImageView
         android:id="@+id/dialogEtProfileImage"
         android:layout_width="80dp"
         android:layout_height="80dp"
         android:layout_gravity="center"
         android:layout_marginBottom="15dp"
-        android:background="#424242"
+        android:background="@drawable/intput"
         android:contentDescription="Profile Image"
         android:scaleType="centerCrop" />
     <Button
@@ -20,7 +20,7 @@
         android:layout_height="43dp"
         android:layout_gravity="center"
         android:layout_marginBottom="16dp"
-        android:background="#4CAF50"
+        android:background="#1B5E20"
         android:text="Change Photo"
         android:textColor="#FFFFFF"
         android:textSize="14sp" />
@@ -28,7 +28,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Name"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="15sp"
         android:textStyle="bold"
         android:layout_marginBottom="8dp" />
@@ -38,18 +38,18 @@
         android:layout_height="43dp"
         android:layout_marginBottom="16dp"
         android:autofillHints="name"
-        android:background="#424242"
+        android:background="@drawable/intput"
         android:hint="Enter your name"
         android:inputType="textPersonName"
         android:padding="12dp"
-        android:textColor="#FFFFFF"
-        android:textColorHint="#CCCCCC"
+        android:textColor="#1B2E1B"
+        android:textColorHint="#6B7C6B"
         android:textSize="15sp" />
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Email"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="15sp"
         android:textStyle="bold"
         android:layout_marginBottom="8dp" />
@@ -59,13 +59,13 @@
         android:layout_height="43dp"
         android:layout_marginBottom="24dp"
         android:autofillHints="emailAddress"
-        android:background="#424242"
+        android:background="@drawable/intput"
         android:enabled="false"
         android:hint="Email address"
         android:inputType="textEmailAddress"
         android:padding="12dp"
-        android:textColor="#CCCCCC"
-        android:textColorHint="#CCCCCC"
+        android:textColor="#6B7C6B"
+        android:textColorHint="#6B7C6B"
         android:textSize="15sp" />
     <LinearLayout
         style="?android:attr/buttonBarStyle"
@@ -88,7 +88,7 @@
             android:layout_height="43dp"
             android:layout_weight="1"
             android:layout_marginStart="8dp"
-            android:background="#4CAF50"
+            android:background="#1B5E20"
             android:text="Save"
             android:textColor="#FFFFFF"
             android:textSize="15sp" />

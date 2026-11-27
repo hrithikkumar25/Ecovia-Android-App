@@ -7,3 +7,4 @@
         <exclude domain="sharedpref" path="api_keys.xml" />
     </cloud-backup>
 </data-extraction-rules>
+   

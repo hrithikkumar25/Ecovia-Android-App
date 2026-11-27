@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#121212"
+    android:background="#F7FAF7"
     android:fillViewport="true">
 
     <LinearLayout
@@ -16,7 +16,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            android:backgroundTint="#282828"
+            app:cardBackgroundColor="#FFFFFF"
             app:cardCornerRadius="16dp"
             app:cardElevation="8dp">
 
@@ -43,7 +43,7 @@
                     android:layout_gravity="center"
                     android:layout_marginBottom="8dp"
                     android:text="User Name"
-                    android:textColor="#22c55e"
+                    android:textColor="#1B5E20"
                     android:textSize="24sp"
                     android:textStyle="bold" />
 
@@ -54,7 +54,7 @@
                     android:layout_gravity="center"
                     android:layout_marginBottom="16dp"
                     android:text="user@example.com"
-                    android:textColor="#FFFFFF"
+                    android:textColor="#1B2E1B"
                     android:textSize="16sp" />
 
                 <LinearLayout
@@ -75,7 +75,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="0"
-                            android:textColor="#4CAF50"
+                            android:textColor="#1B5E20"
                             android:textSize="20sp"
                             android:textStyle="bold" />
 
@@ -84,7 +84,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="Score"
-                            android:textColor="#FFFFFF"
+                            android:textColor="#1B2E1B"
                             android:textSize="12sp" />
 
                     </LinearLayout>
@@ -101,7 +101,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="0"
-                            android:textColor="#4CAF50"
+                            android:textColor="#1B5E20"
                             android:textSize="20sp"
                             android:textStyle="bold" />
 
@@ -110,7 +110,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="Points"
-                            android:textColor="#FFFFFF"
+                            android:textColor="#1B2E1B"
                             android:textSize="12sp" />
 
                     </LinearLayout>
@@ -127,7 +127,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="Level 1"
-                            android:textColor="#4CAF50"
+                            android:textColor="#1B5E20"
                             android:textSize="20sp"
                             android:textStyle="bold" />
 
@@ -136,7 +136,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="Level"
-                            android:textColor="#FFFFFF"
+                            android:textColor="#1B2E1B"
                             android:textSize="12sp" />
 
                     </LinearLayout>
@@ -153,7 +153,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="0 days"
-                            android:textColor="#4CAF50"
+                            android:textColor="#1B5E20"
                             android:textSize="20sp"
                             android:textStyle="bold" />
 
@@ -162,7 +162,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="Streak"
-                            android:textColor="#FFFFFF"
+                            android:textColor="#1B2E1B"
                             android:textSize="12sp" />
 
                     </LinearLayout>
@@ -209,7 +209,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            android:backgroundTint="#282828"
+            app:cardBackgroundColor="#FFFFFF"
             app:cardCornerRadius="16dp"
             app:cardElevation="8dp">
 
@@ -224,7 +224,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="12dp"
                     android:text="Achievements"
-                    android:textColor="#22c55e"
+                    android:textColor="#1B5E20"
                     android:textSize="18sp"
                     android:textStyle="bold" />
 
@@ -241,7 +241,7 @@
                     android:gravity="center"
                     android:padding="12dp"
                     android:text="No achievements available yet."
-                    android:textColor="#B0BEC5"
+                    android:textColor="#6B7C6B"
                     android:textSize="13sp"
                     android:visibility="gone" />
 
@@ -253,7 +253,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            android:backgroundTint="#282828"
+            app:cardBackgroundColor="#FFFFFF"
             app:cardCornerRadius="16dp"
             app:cardElevation="8dp">
 
@@ -273,7 +273,7 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:text="Goals"
-                        android:textColor="#22c55e"
+                        android:textColor="#1B5E20"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -302,7 +302,7 @@
                     android:gravity="center"
                     android:padding="12dp"
                     android:text="No goals yet. Tap Create Goal to set your sustainability target!"
-                    android:textColor="#B0BEC5"
+                    android:textColor="#6B7C6B"
                     android:textSize="13sp"
                     android:visibility="gone" />
             </LinearLayout>
@@ -313,7 +313,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            android:backgroundTint="#282828"
+            app:cardBackgroundColor="#FFFFFF"
             app:cardCornerRadius="16dp"
             app:cardElevation="8dp">
 
@@ -328,7 +328,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="12dp"
                     android:text="Challenges"
-                    android:textColor="#22c55e"
+                    android:textColor="#1B5E20"
                     android:textSize="18sp"
                     android:textStyle="bold" />
 
@@ -345,7 +345,7 @@
                     android:gravity="center"
                     android:padding="12dp"
                     android:text="No active challenges right now."
-                    android:textColor="#B0BEC5"
+                    android:textColor="#6B7C6B"
                     android:textSize="13sp"
                     android:visibility="gone" />
 
@@ -357,7 +357,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            android:backgroundTint="#282828"
+            app:cardBackgroundColor="#FFFFFF"
             app:cardCornerRadius="16dp"
             app:cardElevation="8dp">
 
@@ -372,7 +372,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="12dp"
                     android:text="Account &amp; Preferences"
-                    android:textColor="#22c55e"
+                    android:textColor="#1B5E20"
                     android:textSize="18sp"
                     android:textStyle="bold" />
 
@@ -383,7 +383,7 @@
                     android:layout_marginBottom="12dp"
                     android:checked="true"
                     android:text="Daily Eco Reminders &amp; Notifications"
-                    android:textColor="#FFFFFF" />
+                    android:textColor="#1B2E1B" />
 
                 <Button
                     android:id="@+id/btnViewLeaderboard"

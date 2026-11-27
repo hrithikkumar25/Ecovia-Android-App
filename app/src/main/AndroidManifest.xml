@@ -61,7 +61,7 @@
             android:theme="@style/Theme.Ecovia.Auth"/>
 
         <service
-            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+            android:name=".EcoviaFirebaseMessagingService"
             android:exported="false">
             <intent-filter>
                 <action android:name="com.google.firebase.MESSAGING_EVENT"/>
@@ -98,7 +98,7 @@
             android:resource="@drawable/ic_eco_logo"/>
         <meta-data
             android:name="com.google.firebase.messaging.default_notification_color"
-            android:resource="@color/primary_dark"/>
+            android:resource="@color/primary_green"/>
 
     </application>
 

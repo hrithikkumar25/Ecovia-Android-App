@@ -66,11 +66,11 @@ class DashboardFragment : Fragment(), UniversalAdapterListener {
             setScaleEnabled(true)
             setPinchZoom(true)
             setNoDataText("Log carbon activities to view your emissions trend.")
-            setNoDataTextColor(Color.LTGRAY)
+            setNoDataTextColor(Color.parseColor("#6B7C6B"))
             axisRight.isEnabled = false
-            xAxis.textColor = Color.LTGRAY
-            axisLeft.textColor = Color.LTGRAY
-            legend.textColor = Color.WHITE
+            xAxis.textColor = Color.parseColor("#6B7C6B")
+            axisLeft.textColor = Color.parseColor("#6B7C6B")
+            legend.textColor = Color.parseColor("#1B2E1B")
         }
     }
 
@@ -219,15 +219,15 @@ class DashboardFragment : Fragment(), UniversalAdapterListener {
         }
 
         val dataSet = LineDataSet(entries, "Daily CO2 Emissions (kg)").apply {
-            color = Color.parseColor("#4CAF50")
-            setCircleColor(Color.parseColor("#81C784"))
-            valueTextColor = Color.WHITE
+            color = Color.parseColor("#1B5E20")
+            setCircleColor(Color.parseColor("#2E7D32"))
+            valueTextColor = Color.parseColor("#1B2E1B")
             lineWidth = 2.5f
             circleRadius = 4f
             valueTextSize = 10f
             setDrawFilled(true)
-            fillColor = Color.parseColor("#2E7D32")
-            fillAlpha = 80
+            fillColor = Color.parseColor("#E8F5E9")
+            fillAlpha = 120
         }
 
         binding.chartProgress.xAxis.valueFormatter = IndexAxisValueFormatter(labels)

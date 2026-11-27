@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_margin="6dp"
-    app:cardBackgroundColor="#1E2520"
+    app:cardBackgroundColor="#FFFFFF"
     app:cardCornerRadius="12dp"
     app:cardElevation="4dp"
     app:cardUseCompatPadding="true">
@@ -359,7 +359,7 @@
             android:background="@drawable/btn_rounded"
             android:paddingHorizontal="8dp"
             android:paddingVertical="2dp"
-            android:textColor="#FFFFFF"
+            android:textColor="#1B2E1B"
             android:textSize="9sp"
             android:textStyle="bold"
             android:textAllCaps="true"

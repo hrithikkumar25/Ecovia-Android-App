@@ -2,7 +2,7 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:background="#1E1E1E"
+    android:background="#FFFFFF"
     android:orientation="vertical"
     android:padding="24dp">
 
@@ -11,7 +11,7 @@
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:text="Tip Implementation"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="18sp"
         android:textStyle="bold"
         android:layout_marginBottom="16dp" />
@@ -21,7 +21,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Tip Title"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="16sp"
         android:layout_marginBottom="5dp"/>
 
@@ -30,7 +30,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="I have implemented this tip"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="14sp"
         android:layout_marginBottom="5dp"
         android:layout_marginStart="-6dp"/>
@@ -39,7 +39,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Notes (Optional)"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="14sp"
         android:textStyle="bold"
         android:layout_marginBottom="8dp" />
@@ -49,13 +49,13 @@
         android:layout_width="match_parent"
         android:layout_height="80dp"
         android:layout_marginBottom="24dp"
-        android:background="#424242"
+        android:background="@drawable/intput"
         android:gravity="top"
         android:hint="Add your notes here..."
         android:inputType="textMultiLine"
         android:padding="12dp"
-        android:textColor="#FFFFFF"
-        android:textColorHint="#CCCCCC"
+        android:textColor="#1B2E1B"
+        android:textColorHint="#6B7C6B"
         android:textSize="16sp" />
 
     <LinearLayout
@@ -80,7 +80,7 @@
             android:layout_height="48dp"
             android:layout_weight="1"
             android:layout_marginStart="8dp"
-            android:background="#4CAF50"
+            android:background="#1B5E20"
             android:text="Save"
             android:textColor="#FFFFFF"
             android:textSize="16sp" />

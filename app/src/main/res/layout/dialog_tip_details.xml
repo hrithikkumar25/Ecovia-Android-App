@@ -2,7 +2,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:background="#2E2E2E"
+    android:background="#FFFFFF"
     android:fillViewport="true">
     <LinearLayout
         android:layout_width="match_parent"
@@ -15,7 +15,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Tip Title"
-            android:textColor="#FFFFFF"
+            android:textColor="#1B2E1B"
             android:textSize="20sp"
             android:textStyle="bold"
             android:layout_marginBottom="16dp" />
@@ -25,7 +25,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Tip content goes here"
-            android:textColor="#CCCCCC"
+            android:textColor="#6B7C6B"
             android:textSize="16sp"
             android:layout_marginBottom="16dp" />
 
@@ -34,7 +34,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Category: Energy"
-            android:textColor="#4CAF50"
+            android:textColor="#1B5E20"
             android:textSize="14sp"
             android:layout_marginBottom="8dp" />
 
@@ -43,7 +43,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Difficulty: Beginner"
-            android:textColor="#4CAF50"
+            android:textColor="#1B5E20"
             android:textSize="14sp"
             android:layout_marginBottom="8dp" />
 
@@ -52,7 +52,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Impact: Medium"
-            android:textColor="#4CAF50"
+            android:textColor="#1B5E20"
             android:textSize="14sp"
             android:layout_marginBottom="8dp" />
 
@@ -61,7 +61,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Likes: 0"
-            android:textColor="#4CAF50"
+            android:textColor="#1B5E20"
             android:textSize="14sp"
             android:layout_marginBottom="16dp" />
 
@@ -70,7 +70,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="No steps provided"
-            android:textColor="#CCCCCC"
+            android:textColor="#6B7C6B"
             android:textSize="14sp"
             android:layout_marginBottom="16dp" />
 
@@ -79,7 +79,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="No tags"
-            android:textColor="#CCCCCC"
+            android:textColor="#6B7C6B"
             android:textSize="14sp"
             android:layout_marginBottom="24dp" />
 
@@ -87,7 +87,7 @@
             android:id="@+id/btnTipDetailsClose"
             android:layout_width="match_parent"
             android:layout_height="48dp"
-            android:background="#4CAF50"
+            android:background="#1B5E20"
             android:text="Close"
             android:textColor="#FFFFFF"
             android:textSize="16sp" />

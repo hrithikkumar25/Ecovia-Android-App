@@ -236,6 +236,9 @@ class TrackingFragment : Fragment(), UniversalAdapterListener {
         binding.btnAddTracking.setOnClickListener {
             showAddTrackingDialog()
         }
+        binding.btnExportCsv.setOnClickListener {
+            exportTrackingHistoryToCsv()
+        }
     }
 
     private fun saveInlineTrackingEntry() {
@@ -431,6 +434,30 @@ class TrackingFragment : Fragment(), UniversalAdapterListener {
             }
             .setNegativeButton("Cancel", null)
             .show()
+    }
+
+    private fun exportTrackingHistoryToCsv() {
+        val history = viewModel.trackingData.value.orEmpty()
+        if (history.isEmpty()) {
+            Toast.makeText(requireContext(), "No tracking data available to export.", Toast.LENGTH_SHORT).show()
+            return
+        }
+        val csvBuilder = StringBuilder()
+        csvBuilder.append("Date,Category,Activity,Value,Unit,CO2_Emissions_kg\n")
+        history.forEach { item ->
+            csvBuilder.append("\"${item.date}\",")
+                .append("\"${item.category}\",")
+                .append("\"${item.activityType}\",")
+                .append("${item.value},")
+                .append("\"${item.unit}\",")
+                .append("${item.emissions}\n")
+        }
+        val sendIntent = Intent(Intent.ACTION_SEND).apply {
+            type = "text/csv"
+            putExtra(Intent.EXTRA_SUBJECT, "Ecovia Carbon Tracking History")
+            putExtra(Intent.EXTRA_TEXT, csvBuilder.toString())
+        }
+        startActivity(Intent.createChooser(sendIntent, "Export Tracking Data"))
     }
 
     override fun onDestroyView() {

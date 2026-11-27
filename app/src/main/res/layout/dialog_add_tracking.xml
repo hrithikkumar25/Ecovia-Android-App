@@ -5,12 +5,12 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:orientation="vertical"
     android:padding="24dp"
-    android:background="#2E2E2E">
+    android:background="#FFFFFF">
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Category"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="14sp"
         android:textStyle="bold"
         android:layout_marginBottom="8dp" />
@@ -19,10 +19,10 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="16dp"
-        android:textColorHint="#CCCCCC"
+        android:textColorHint="#6B7C6B"
         app:endIconMode="dropdown_menu"
         app:boxBackgroundMode="filled"
-        app:boxBackgroundColor="#424242"
+        app:boxBackgroundColor="#F7FAF7"
         app:boxStrokeColor="@android:color/transparent"
         app:boxStrokeWidth="0dp">
 
@@ -32,8 +32,8 @@
             android:layout_height="48dp"
             android:hint="Select Category"
             android:inputType="none"
-            android:textColor="#FFFFFF"
-            android:textColorHint="#CCCCCC"
+            android:textColor="#1B2E1B"
+            android:textColorHint="#6B7C6B"
             android:textSize="14sp"
             android:paddingStart="12dp"
             android:paddingEnd="12dp" />
@@ -43,7 +43,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Activity"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="14sp"
         android:textStyle="bold"
         android:layout_marginBottom="8dp" />
@@ -52,10 +52,10 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="16dp"
-        android:textColorHint="#CCCCCC"
+        android:textColorHint="#6B7C6B"
         app:endIconMode="dropdown_menu"
         app:boxBackgroundMode="filled"
-        app:boxBackgroundColor="#424242"
+        app:boxBackgroundColor="#F7FAF7"
         app:boxStrokeColor="@android:color/transparent"
         app:boxStrokeWidth="0dp">
 
@@ -65,8 +65,8 @@
             android:layout_height="48dp"
             android:hint="Select Activity"
             android:inputType="none"
-            android:textColor="#FFFFFF"
-            android:textColorHint="#CCCCCC"
+            android:textColor="#1B2E1B"
+            android:textColorHint="#6B7C6B"
             android:textSize="14sp"
             android:paddingStart="12dp"
             android:paddingEnd="12dp" />
@@ -76,7 +76,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Value"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="14sp"
         android:textStyle="bold"
         android:layout_marginBottom="8dp" />
@@ -86,19 +86,19 @@
         android:layout_width="match_parent"
         android:layout_height="48dp"
         android:layout_marginBottom="16dp"
-        android:background="#424242"
+        android:background="@drawable/intput"
         android:hint="Enter value"
         android:inputType="numberDecimal"
         android:padding="12dp"
-        android:textColor="#FFFFFF"
-        android:textColorHint="#CCCCCC"
+        android:textColor="#1B2E1B"
+        android:textColorHint="#6B7C6B"
         android:textSize="16sp" />
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Unit"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="14sp"
         android:textStyle="bold"
         android:layout_marginBottom="8dp" />
@@ -107,12 +107,12 @@
         android:id="@+id/etDialogUnit"
         android:layout_width="match_parent"
         android:layout_height="48dp"
-        android:background="#424242"
+        android:background="@drawable/intput"
         android:hint="Enter unit"
         android:inputType="text"
         android:padding="12dp"
-        android:textColor="#FFFFFF"
-        android:textColorHint="#CCCCCC"
+        android:textColor="#1B2E1B"
+        android:textColorHint="#6B7C6B"
         android:textSize="16sp" />
 
 </LinearLayout>

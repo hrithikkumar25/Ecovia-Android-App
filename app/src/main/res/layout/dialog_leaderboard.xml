@@ -4,13 +4,13 @@
     android:layout_height="wrap_content"
     android:orientation="vertical"
     android:padding="24dp"
-    android:background="#2E2E2E">
+    android:background="#FFFFFF">
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:text="Leaderboard"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="18sp"
         android:textStyle="bold"
         android:layout_marginBottom="16dp" />
@@ -20,14 +20,14 @@
         android:layout_width="match_parent"
         android:layout_height="400dp"
         android:layout_marginBottom="16dp"
-        android:background="#424242"
+        android:background="@drawable/intput"
         android:padding="8dp" />
 
     <Button
         android:id="@+id/btnLeaderboardClose"
         android:layout_width="match_parent"
         android:layout_height="48dp"
-        android:background="#4CAF50"
+        android:background="#1B5E20"
         android:text="Close"
         android:textColor="#FFFFFF"
         android:textSize="16sp" />

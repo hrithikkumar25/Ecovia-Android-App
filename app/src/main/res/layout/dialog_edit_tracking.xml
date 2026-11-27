@@ -4,7 +4,7 @@
     android:layout_height="wrap_content"
     android:orientation="vertical"
     android:padding="24dp"
-    android:background="#1E1E1E">
+    android:background="#FFFFFF">
 
     <ImageView
         android:layout_width="48dp"
@@ -13,7 +13,7 @@
         android:layout_marginBottom="16dp"
         android:src="@drawable/ic_tracking"
         android:background="@drawable/btn_rounded"
-        android:backgroundTint="#4CAF50"
+        android:backgroundTint="#1B5E20"
         android:padding="8dp" />
 
     <TextView
@@ -29,7 +29,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Value"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="14sp"
         android:textStyle="bold"
         android:layout_marginBottom="8dp" />
@@ -39,19 +39,19 @@
         android:layout_width="match_parent"
         android:layout_height="48dp"
         android:layout_marginBottom="16dp"
-        android:background="#424242"
+        android:background="@drawable/intput"
         android:hint="Enter value"
         android:inputType="numberDecimal"
         android:padding="12dp"
-        android:textColor="#FFFFFF"
-        android:textColorHint="#CCCCCC"
+        android:textColor="#1B2E1B"
+        android:textColorHint="#6B7C6B"
         android:textSize="16sp" />
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Unit"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="14sp"
         android:textStyle="bold"
         android:layout_marginBottom="8dp" />
@@ -60,12 +60,12 @@
         android:id="@+id/etEditTrackUnit"
         android:layout_width="match_parent"
         android:layout_height="48dp"
-        android:background="#424242"
+        android:background="@drawable/intput"
         android:hint="Enter unit"
         android:inputType="text"
         android:padding="12dp"
-        android:textColor="#FFFFFF"
-        android:textColorHint="#CCCCCC"
+        android:textColor="#1B2E1B"
+        android:textColorHint="#6B7C6B"
         android:textSize="16sp"
         android:layout_marginBottom="16dp"/>
 

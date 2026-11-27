@@ -4,13 +4,13 @@
     android:layout_height="wrap_content"
     android:orientation="vertical"
     android:padding="24dp"
-    android:background="#2E2E2E">
+    android:background="#FFFFFF">
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:text="Update Progress"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="18sp"
         android:textStyle="bold"
         android:layout_marginBottom="16dp" />
@@ -32,7 +32,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Current Value"
-                android:textColor="#FFFFFF"
+                android:textColor="#1B2E1B"
                 android:textSize="14sp"
                 android:textStyle="bold"
                 android:layout_marginBottom="4dp" />
@@ -42,7 +42,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="0"
-                android:textColor="#4CAF50"
+                android:textColor="#1B5E20"
                 android:textSize="16sp" />
         </LinearLayout>
 
@@ -57,7 +57,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Target Value"
-                android:textColor="#FFFFFF"
+                android:textColor="#1B2E1B"
                 android:textSize="14sp"
                 android:textStyle="bold"
                 android:layout_marginBottom="4dp" />
@@ -67,7 +67,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="0"
-                android:textColor="#4CAF50"
+                android:textColor="#1B5E20"
                 android:textSize="16sp" />
         </LinearLayout>
     </LinearLayout>
@@ -76,7 +76,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="New Progress Value"
-        android:textColor="#FFFFFF"
+        android:textColor="#1B2E1B"
         android:textSize="14sp"
         android:textStyle="bold"
         android:layout_marginBottom="8dp" />
@@ -86,12 +86,12 @@
         android:layout_width="match_parent"
         android:layout_height="48dp"
         android:layout_marginBottom="24dp"
-        android:background="#424242"
+        android:background="@drawable/intput"
         android:hint="Enter progress value"
         android:inputType="numberDecimal"
         android:padding="12dp"
-        android:textColor="#FFFFFF"
-        android:textColorHint="#CCCCCC"
+        android:textColor="#1B2E1B"
+        android:textColorHint="#6B7C6B"
         android:textSize="16sp" />
 
     <LinearLayout
@@ -116,7 +116,7 @@
             android:layout_height="48dp"
             android:layout_weight="1"
             android:layout_marginStart="8dp"
-            android:background="#4CAF50"
+            android:background="#1B5E20"
             android:text="Update"
             android:textColor="#FFFFFF"
             android:textSize="16sp" />

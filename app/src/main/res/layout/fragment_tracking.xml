@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#121212"
+    android:background="#F7FAF7"
     android:fillViewport="true">
 
     <LinearLayout
@@ -16,7 +16,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            android:backgroundTint="#282828"
+            app:cardBackgroundColor="#FFFFFF"
             app:cardCornerRadius="16dp"
             app:cardElevation="8dp">
 
@@ -44,7 +44,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="0 kg CO₂"
-                            android:textColor="#4ade80"
+                            android:textColor="#1B5E20"
                             android:textSize="18sp"
                             android:textStyle="bold" />
 
@@ -53,7 +53,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="Total Emissions"
-                            android:textColor="#FFFFFF"
+                            android:textColor="#1B2E1B"
                             android:textSize="12sp" />
                     </LinearLayout>
 
@@ -69,7 +69,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="0 kg CO₂"
-                            android:textColor="#4ade80"
+                            android:textColor="#1B5E20"
                             android:textSize="18sp"
                             android:textStyle="bold" />
 
@@ -78,7 +78,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="Weekly"
-                            android:textColor="#FFFFFF"
+                            android:textColor="#1B2E1B"
                             android:textSize="12sp" />
                     </LinearLayout>
 
@@ -94,7 +94,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="0 kg CO₂"
-                            android:textColor="#4ade80"
+                            android:textColor="#1B5E20"
                             android:textSize="18sp"
                             android:textStyle="bold" />
 
@@ -103,7 +103,7 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="center"
                             android:text="Monthly"
-                            android:textColor="#FFFFFF"
+                            android:textColor="#1B2E1B"
                             android:textSize="12sp" />
                     </LinearLayout>
                 </LinearLayout>
@@ -112,7 +112,7 @@
                     android:id="@+id/tabLayout"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:backgroundTint="#282828"
+                    app:cardBackgroundColor="#FFFFFF"
                     app:tabIndicatorColor="#FFFFFF"
                     app:tabSelectedTextColor="#FFFFFF"
                     app:tabTextColor="#FFFFFF" />
@@ -123,7 +123,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            android:backgroundTint="#282828"
+            app:cardBackgroundColor="#FFFFFF"
             app:cardCornerRadius="16dp"
             app:cardElevation="8dp">
 
@@ -137,7 +137,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Tracking Mode"
-                    android:textColor="#4ade80"
+                    android:textColor="#1B5E20"
                     android:textSize="16sp"
                     android:textStyle="bold"
                     android:layout_marginBottom="8dp" />
@@ -155,7 +155,7 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:text="Manual Entry"
-                        android:textColor="#4ade80"
+                        android:textColor="#1B5E20"
                         android:checked="true" />
 
                     <RadioButton
@@ -164,14 +164,14 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:text="GPS Tracking"
-                        android:textColor="#4ade80" />
+                        android:textColor="#1B5E20" />
                 </RadioGroup>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Category"
-                    android:textColor="#4ade80"
+                    android:textColor="#1B5E20"
                     android:textSize="14sp"
                     android:textStyle="bold" />
 
@@ -179,7 +179,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:background="@null"
-                    android:textColorHint="#FFFFFF"
+                    android:textColorHint="#6B7C6B"
                     android:layout_marginBottom="10dp"
                     app:endIconMode="dropdown_menu"
                     app:endIconTint="#FFFFFF">
@@ -191,7 +191,7 @@
                         android:paddingStart="12dp"
                         android:paddingEnd="12dp"
                         android:hint="Select Category"
-                        android:textColor="#FFFFFF"
+                        android:textColor="#1B2E1B"
                         android:dropDownHeight="wrap_content"
                         android:completionThreshold="1"
                         android:inputType="none"
@@ -202,7 +202,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Activity"
-                    android:textColor="#4ade80"
+                    android:textColor="#1B5E20"
                     android:textSize="14sp"
                     android:textStyle="bold" />
 
@@ -210,7 +210,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:background="@null"
-                    android:textColorHint="#FFFFFF"
+                    android:textColorHint="#6B7C6B"
                     android:layout_marginBottom="10dp"
                     app:endIconMode="dropdown_menu"
                     app:endIconTint="#FFFFFF">
@@ -222,7 +222,7 @@
                         android:paddingStart="12dp"
                         android:paddingEnd="12dp"
                         android:hint="Select Activity"
-                        android:textColor="#FFFFFF"
+                        android:textColor="#1B2E1B"
                         android:textSize="14sp"
                         android:dropDownHeight="wrap_content"
                         android:completionThreshold="1"
@@ -248,7 +248,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Value"
-                            android:textColor="#4ade80"
+                            android:textColor="#1B5E20"
                             android:textSize="14sp"
                             android:textStyle="bold"
                             android:layout_marginBottom="5dp"/>
@@ -259,10 +259,10 @@
                             android:layout_height="45dp"
                             android:background="@drawable/intput"
                             android:hint="Enter value"
-                            android:textColorHint="#FFFFFF"
+                            android:textColorHint="#6B7C6B"
                             android:inputType="numberDecimal"
                             android:padding="12dp"
-                            android:textColor="#FFFFFF"
+                            android:textColor="#1B2E1B"
                             android:textSize="16sp" />
                     </LinearLayout>
 
@@ -277,7 +277,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Unit"
-                            android:textColor="#4ade80"
+                            android:textColor="#1B5E20"
                             android:textSize="14sp"
                             android:textStyle="bold"
                             android:layout_marginBottom="5dp" />
@@ -288,10 +288,10 @@
                             android:layout_height="45dp"
                             android:background="@drawable/intput"
                             android:hint="Enter unit"
-                            android:textColorHint="#FFFFFF"
+                            android:textColorHint="#6B7C6B"
                             android:inputType="text"
                             android:padding="12dp"
-                            android:textColor="#FFFFFF"
+                            android:textColor="#1B2E1B"
                             android:textSize="16sp" />
                     </LinearLayout>
                 </LinearLayout>
@@ -307,10 +307,10 @@
                         android:layout_height="48dp"
                         android:layout_weight="1"
                         android:layout_marginEnd="8dp"
-                        android:backgroundTint="#4ade80"
+                        android:backgroundTint="#1B5E20"
                         android:elevation="4dp"
                         android:text="Save Tracking"
-                        android:textColor="#000000"
+                        android:textColor="#FFFFFF"
                         android:textSize="16sp" />
 
                     <Button
@@ -319,10 +319,10 @@
                         android:layout_height="48dp"
                         android:layout_weight="1"
                         android:layout_marginStart="8dp"
-                        android:backgroundTint="#4ade80"
+                        android:backgroundTint="#1B5E20"
                         android:elevation="4dp"
                         android:text="Add Tracking"
-                        android:textColor="#000000"
+                        android:textColor="#FFFFFF"
                         android:textSize="16sp" />
                 </LinearLayout>
             </LinearLayout>
@@ -331,7 +331,7 @@
         <androidx.cardview.widget.CardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:backgroundTint="#282828"
+            app:cardBackgroundColor="#FFFFFF"
             app:cardCornerRadius="16dp"
             app:cardElevation="8dp">
 
@@ -341,14 +341,33 @@
                 android:orientation="vertical"
                 android:padding="16dp">
 
-                <TextView
-                    android:layout_width="wrap_content"
+                <LinearLayout
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Tracking History"
-                    android:textColor="#4ade80"
-                    android:textSize="18sp"
-                    android:textStyle="bold"
-                    android:layout_marginBottom="16dp" />
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Tracking History"
+                        android:textColor="#1B5E20"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        android:id="@+id/btnExportCsv"
+                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="36dp"
+                        android:text="Export CSV"
+                        android:textAllCaps="false"
+                        android:textColor="#1B5E20"
+                        android:textSize="12sp"
+                        app:strokeColor="#1B5E20" />
+                </LinearLayout>
 
                 <androidx.recyclerview.widget.RecyclerView
                     android:id="@+id/rvTrackingData"
@@ -363,7 +382,7 @@
                     android:gravity="center"
                     android:padding="16dp"
                     android:text="No tracking entries found for this category yet."
-                    android:textColor="#B0BEC5"
+                    android:textColor="#6B7C6B"
                     android:textSize="13sp"
                     android:visibility="gone" />
             </LinearLayout>
