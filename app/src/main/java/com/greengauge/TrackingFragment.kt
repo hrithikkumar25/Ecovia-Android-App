@@ -278,6 +278,23 @@ class TrackingFragment : Fragment(), UniversalAdapterListener {
         viewModel.saveTrackingData(entry)
         binding.etValue.text?.clear()
         gpsStartLocation = null
+
+        // Tactile button bounce & visual success confirmation
+        binding.btnSaveTracking.animate()
+            .scaleX(0.92f)
+            .scaleY(0.92f)
+            .setDuration(80)
+            .withEndAction {
+                binding.btnSaveTracking.animate()
+                    .scaleX(1f)
+                    .scaleY(1f)
+                    .setDuration(120)
+                    .setInterpolator(android.view.animation.OvershootInterpolator(1.4f))
+                    .start()
+            }
+            .start()
+
+        Toast.makeText(requireContext(), "Activity logged! ${entry.activityType} (${entry.emissions.formatEmission()})", Toast.LENGTH_SHORT).show()
     }
 
     private fun showAddTrackingDialog() {

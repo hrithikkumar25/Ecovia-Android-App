@@ -19,6 +19,7 @@
 
         <!-- Header: Welcome Greeting, User Name & Refresh Button -->
         <LinearLayout
+            android:id="@+id/llHeaderSection"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
@@ -81,6 +82,7 @@
 
         <!-- Primary Hero Card: Carbon Footprint + Circular Animated Progress -->
         <androidx.cardview.widget.CardView
+            android:id="@+id/cardCarbonHero"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
@@ -217,10 +219,14 @@
 
             <!-- Card 1: Score -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/cardScore"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="4dp"
                 android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground"
                 app:cardBackgroundColor="@color/white_cards"
                 app:cardCornerRadius="14dp"
                 app:cardElevation="2dp">
@@ -252,10 +258,14 @@
 
             <!-- Card 2: Points -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/cardPoints"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginHorizontal="4dp"
                 android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground"
                 app:cardBackgroundColor="@color/white_cards"
                 app:cardCornerRadius="14dp"
                 app:cardElevation="2dp">
@@ -287,10 +297,14 @@
 
             <!-- Card 3: Level -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/cardLevel"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginHorizontal="4dp"
                 android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground"
                 app:cardBackgroundColor="@color/white_cards"
                 app:cardCornerRadius="14dp"
                 app:cardElevation="2dp">
@@ -322,10 +336,14 @@
 
             <!-- Card 4: Streak -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/cardStreak"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="4dp"
                 android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?android:attr/selectableItemBackground"
                 app:cardBackgroundColor="@color/white_cards"
                 app:cardCornerRadius="14dp"
                 app:cardElevation="2dp">
@@ -358,9 +376,13 @@
 
         <!-- Daily Eco Challenge Card -->
         <androidx.cardview.widget.CardView
+            android:id="@+id/cardDailyChallenge"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground"
             app:cardBackgroundColor="@color/warm_cream"
             app:cardCornerRadius="16dp"
             app:cardElevation="2dp">
@@ -378,6 +400,7 @@
                     android:orientation="horizontal">
 
                     <TextView
+                        android:id="@+id/badgeDailyChallenge"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:background="@drawable/bg_badge_lime"
@@ -422,11 +445,23 @@
                     android:text="Log one zero-emission or public transit trip today to reduce your carbon footprint."
                     android:textColor="@color/secondary_text"
                     android:textSize="13sp" />
+
+                <ProgressBar
+                    android:id="@+id/pbChallengeProgress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="6dp"
+                    android:layout_marginTop="10dp"
+                    android:indeterminate="false"
+                    android:max="100"
+                    android:progress="0"
+                    android:progressTint="@color/primary_emerald" />
             </LinearLayout>
         </androidx.cardview.widget.CardView>
 
         <!-- Progress Chart Card -->
         <androidx.cardview.widget.CardView
+            android:id="@+id/cardProgressChart"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
@@ -462,6 +497,52 @@
                     android:layout_width="match_parent"
                     android:layout_height="190dp"
                     android:layout_marginTop="12dp" />
+
+                <!-- Illustrated Empty State for Chart -->
+                <LinearLayout
+                    android:id="@+id/llChartEmptyState"
+                    android:layout_width="match_parent"
+                    android:layout_height="180dp"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:alpha="0.6"
+                        android:contentDescription="No emissions"
+                        android:src="@drawable/ic_eco_logo"
+                        app:tint="@color/primary_emerald" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="No emissions tracked yet"
+                        android:textColor="@color/forest_green"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Track your commute or daily activities to see your trend"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnEmptyStateTrack"
+                        style="@style/Widget.MaterialComponents.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Track Activity →"
+                        android:textAllCaps="false"
+                        android:textColor="@color/primary_emerald"
+                        android:textStyle="bold" />
+                </LinearLayout>
             </LinearLayout>
         </androidx.cardview.widget.CardView>
 

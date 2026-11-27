@@ -15,7 +15,13 @@ Ecovia solves this by providing an evidence-based personal carbon accounting pla
 ## Features
 
 - **Nature + Modern Fintech UI/UX Redesign**: Built with Forest Green (`#123D32`), Primary Emerald (`#238B68`), Secondary Green (`#55A77A`), Mint Background (`#E5F3E9`), Warm Cream (`#F6F4E9`), White Cards (`#FFFFFF`), Forest Charcoal Text (`#19372B`), Lime Accent (`#C4E86B`), and Coral Accent (`#F28C70`).
-- **Interactive Animations**: Smooth cubic bezier chart entry animation (`MPAndroidChart`), animated circular carbon progress indicator, scale/fade splash transitions, and tactile button feedback.
+- **Advanced Interactive Animations**:
+  - Smooth orchestrated Splash entrance with floating leaf rotation, scale-in, and delayed tagline fade.
+  - Staggered Dashboard entrance: greeting slide-down, hero card slide-up, sequentially popping metric cards, and challenge scale-in.
+  - ValueAnimator-driven number counting for CO₂ emissions and sustainability score.
+  - Animated circular progress ring and pulsing Daily Challenge badge.
+  - Interactive cubic bezier chart with touch tooltips and illustrated empty state.
+  - Tactile spring-like scale feedback on metric cards, challenge card, and tracking submission.
 - **Fixed System Inset & Status Bar Layout**: Native `fitsSystemWindows` and edge-to-edge layout handling ensuring the toolbar and dashboard title never overlap the notch, clock, or status bar icons.
 - **Firebase Authentication**: Email/password registration and login, password reset, Google Sign-In support, persistent session routing, and clean sign-out.
 - **Dashboard**: Real-time summary of total/weekly/monthly CO₂ emissions, sustainability score, level, streak days, category breakdown, 7-day trend chart (`MPAndroidChart`), daily eco tip, recent activities, and quick navigation.
