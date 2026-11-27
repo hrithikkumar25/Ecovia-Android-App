@@ -1,9 +1,16 @@
  # Ecovia – Eco-Friendly Living Guide (Android App) & Carbon Tracker
 
-Ecovia is a native Android application built with Kotlin, XML + Material Design, Firebase Authentication, and Cloud Firestore that helps users track their daily carbon footprint, discover eco-friendly products, adopt sustainability tips, and achieve personal green goals.
-## Problem Statement
+Ecovia is a native Android application built with Kotlin, XML + Material Design 3, Firebase Authentication, Cloud Firestore, Firebase Storage, and WorkManager. It helps users track their daily carbon footprint across multiple categories, discover verified eco-friendly products, adopt daily sustainability tips, achieve measurable green goals, and stay motivated through gamification.
 
-Individuals often want to lower their environmental impact but lack a unified mobile tool to quantify everyday emissions (transportation, energy, diet, waste, water, shopping), discover verified sustainable alternatives, and stay motivated through measurable goals and challenges.
+## Project Objectives & Problem Statement
+
+Individuals often aspire to live more sustainably and lower their environmental impact, but lack an intuitive, all-in-one mobile tool to:
+1. Quantify everyday carbon emissions across transportation, energy, diet, waste, water, and shopping.
+2. Discover verified sustainable alternatives and compare eco-friendly products.
+3. Adopt practical, actionable sustainability tips and measure cumulative positive impact.
+4. Stay committed through personalized streaks, levels, achievements, and friendly leaderboards.
+
+Ecovia solves this by providing an evidence-based personal carbon accounting platform directly on mobile devices with a clean, modern **Green & White** aesthetic.
 
 ## Features
 

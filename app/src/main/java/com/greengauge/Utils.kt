@@ -1,7 +1,9 @@
 package com.greengauge
 
+import android.app.Activity
 import android.content.Context
 import android.content.pm.PackageManager
+import android.view.inputmethod.InputMethodManager
 import android.util.Patterns
 import androidx.core.content.ContextCompat
 import java.security.MessageDigest
@@ -464,6 +466,12 @@ object PermissionUtils {
 
     fun hasStoragePermission(context: Context): Boolean {
         return ContextCompat.checkSelfPermission(context, android.Manifest.permission.READ_EXTERNAL_STORAGE) == PackageManager.PERMISSION_GRANTED
+    }
+
+    fun hideKeyboard(activity: Activity) {
+        val view = activity.currentFocus ?: activity.window.decorView
+        val imm = activity.getSystemService(Context.INPUT_METHOD_SERVICE) as? InputMethodManager
+        imm?.hideSoftInputFromWindow(view.windowToken, 0)
     }
 }
 

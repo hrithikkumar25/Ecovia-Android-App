@@ -274,6 +274,7 @@ class TrackingFragment : Fragment(), UniversalAdapterListener {
             emissions = emissions,
             date = DateUtils.getCurrentDate()
         )
+        requireActivity().let { act -> PermissionUtils.hideKeyboard(act) }
         viewModel.saveTrackingData(entry)
         binding.etValue.text?.clear()
         gpsStartLocation = null

@@ -166,9 +166,11 @@ class AuthActivity : AppCompatActivity() {
                 valid = false
             }
             if (valid) {
+                PermissionUtils.hideKeyboard(this)
                 viewModel.registerUser(email, password, name)
             }
         } else if (valid) {
+            PermissionUtils.hideKeyboard(this)
             viewModel.authenticateUser(email, password)
         }
     }
